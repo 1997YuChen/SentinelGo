@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SentinelGo プライバシーポリシー - SentinelGo</title>
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--text:#1c1c1e;--muted:#5f6368;--accent:#0a64d6;--line:#e3e5e8}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--card:#1c1c1e;--text:#f2f2f7;--muted:#a1a1a6;--accent:#409cff;--line:#2c2c2e}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang TC","Hiragino Sans","Noto Sans TC",sans-serif}
+main{max-width:820px;margin:0 auto;padding:20px 18px 60px}
+header{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;margin-bottom:8px}
+.brand{font-weight:700;font-size:15px;color:var(--muted)}.langs a,.nav a{color:var(--accent);text-decoration:none;font-size:14px;margin-left:10px}
+.nav{margin:4px 0 18px}.nav a{margin:0 12px 0 0}
+h1{font-size:28px;line-height:1.3;margin:10px 0 4px}h2{font-size:20px;margin:30px 0 8px;padding-top:6px;border-top:1px solid var(--line)}h3{font-size:17px;margin:18px 0 4px}
+.meta{color:var(--muted);font-size:14px;margin-bottom:18px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:14px 0}
+ul{padding-left:22px}li{margin:4px 0}table{border-collapse:collapse;width:100%;font-size:14px;margin:10px 0}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--card)}
+a{color:var(--accent)}footer{margin-top:40px;color:var(--muted);font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+<main>
+<header><span class="brand">SentinelGo 行動哨兵</span><span class="langs"><a href="privacy.html">繁體中文</a> <a href="privacy-en.html">English</a></span></header>
+<nav class="nav"><a href="privacy-ja.html">プライバシー</a><a href="terms-ja.html">利用規約</a><a href="disclaimer-ja.html">免責事項</a><a href="support-ja.html">サポート</a></nav>
+<h1>SentinelGo プライバシーポリシー</h1>
+<div class="meta">施行日：2026年11月30日</div>
+
+<p>SentinelGo（以下「本アプリ」または「当方」）は、お客様のプライバシーを大切にしています。本ポリシーでは、収集するデータ、その理由、保存場所と期間、お客様が管理できる方法を説明します。原則はシンプルです。<strong>端末でできることは端末の中だけで行い、サインイン・購読・クラウド機能をお使いのときだけ、必要最小限のデータをクラウドに送ります。</strong></p>
+
+<div class="card"><strong>概要</strong>
+<ul>
+<li>人・動物・車両・動きの検知はすべて端末内で行われ、カメラ映像が解析のためにサーバーへ送られることはありません。</li>
+<li>写真・動画・イベント記録は端末に保存されます（写真は「写真」アプリ、動画と記録はアプリ内）。Pro を購読して「クラウド動画バックアップ」を使う場合のみ、イベントクリップを圧縮してアップロードします。</li>
+<li>Plus／Pro を購読してクラウド機能をオンにした場合のみ、小さなイベント画像をアップロードし、7日（Plus）または30日（Pro）後に自動削除します。Pro のクラウド動画は30日間保存します。</li>
+<li>リモート視聴のライブ映像がサーバーに録画・保存されることはありません。</li>
+<li>アプリ内でいつでもアカウントを削除でき、クラウド上のデータも一緒に削除されます。</li>
+</ul></div>
+
+<h2>1. 収集するデータ</h2>
+<h3>1.1 アカウント情報</h3>
+<p>本アプリの利用にはサインインが必要です。次のいずれかを選べます。</p>
+<ul>
+<li><strong>Apple でサインイン</strong>：Apple が提供するアカウント識別子と、共有を許可した名前・メールアドレス（Apple の「メールを非公開」の中継アドレスの場合があります）。</li>
+<li><strong>Google でサインイン</strong>：Google アカウントの識別子・名前・メールアドレス。</li>
+<li><strong>ゲスト</strong>：匿名の識別子のみで、名前やメールアドレスは取得しません。ゲストは購読・リモート視聴・共有を利用できません。</li>
+</ul>
+<p>目的：サインイン、購読の確認、お客様の他の端末や許可した家族がカメラにアクセスできるようにするため。アカウントは Google Firebase Authentication で管理されます。</p>
+<p><strong>プロフィール（名前とプロフィール写真）</strong>：アプリ内で表示名とプロフィール写真を設定できます。写真は端末上で縮小（約240×240ピクセル）され、名前とともに Google Firebase Firestore に保存されます。見られるのはお客様本人と、同じ共有グループのアカウント（オーナーとメンバー）だけです。名前の変更や写真の削除はアプリ内でいつでもでき、アカウントを削除すると一緒に削除されます。</p>
+
+<h3>1.2 端末情報</h3>
+<p>リモート視聴・通知・共有を利用する場合、端末名（カメラ名として表示）、機種、アプリのバージョン、アプリの言語、プッシュ通知用の識別子（Firebase Cloud Messaging のトークン）、カメラがオンラインか・録画中か・最終接続時刻を保存します。</p>
+
+<h3>1.3 端末内だけに保存されるデータ（当方は取得しません）</h3>
+<ul>
+<li><strong>カメラ</strong>：検知と録画に使用。映像は端末上の Apple Vision と内蔵の認識モデルで処理されます。</li>
+<li><strong>写真</strong>：写真モードで撮った写真は「写真」アプリに保存されます。ドラレコの動画は「写真に保存」を押したときだけ保存されます。</li>
+<li><strong>動画とイベント記録</strong>：アプリ内に保存され、ループ録画は設定した容量に応じて古い動画から上書きされます（Pro のクラウド動画バックアップは例外。1.6 を参照）。</li>
+<li><strong>位置情報</strong>：イベントの場所、ドラレコの速度・方角・ルートに使用し、端末内に保存します（クラウドイベントの位置は 1.5、天気と地名の検索は 1.11 を参照）。</li>
+<li><strong>マイク</strong>：ドラレコまたは監視カメラで録音をオンにしたときだけ録音し、音声は動画ファイル内にのみ保存されます（Pro のクラウド動画バックアップを使う場合、クリップ内の音声も一緒にアップロードされます）。トークの音声はリアルタイムで送られるだけで保存されません。</li>
+<li><strong>モーションセンサー</strong>：ドラレコの G 値と衝撃検知に使用します。</li>
+</ul>
+<p>アプリを削除すると、これらのデータも削除されます（「写真」アプリに保存した写真・動画を除く）。</p>
+
+<h3>1.4 リモート視聴（有料）</h3>
+<p>ライブ映像と音声は WebRTC により2台の端末間で暗号化して直接送信されます。直接接続できない場合は、Cloudflare の中継サーバーが暗号化されたデータを転送しますが、中継サーバーは内容を復号・録画・保存しません。接続のための情報（ネットワークアドレスを含む）は Firestore に一時的に保存され、1日以内に自動削除されます。ライブ視聴は同時に1人までで、カメラ側の端末に視聴中の人が表示されます。</p>
+
+<h3>1.5 クラウドイベントと通知（有料）</h3>
+<p>Plus／Pro を購読し「検知時に通知を送る」をオンにすると、カメラ側の端末は検知時に縮小したイベント画像（長辺約640ピクセル）、検知カテゴリ、カメラ名、時刻をアップロードします。端末に位置情報の権限がある場合は、イベントの位置も保存します。通知の内容（カメラ名と検知カテゴリ）は Google Firebase Cloud Messaging と Apple のプッシュ通知サービスを経由して届きます。クラウドイベントは7日（Plus）または30日（Pro）後に自動削除され、アプリ内でいつでも削除できます。</p>
+
+<h3>1.6 クラウド動画バックアップ（Pro）</h3>
+<p>Pro を購読すると、次の動画を圧縮して（モニターは約720p、ドラレコは HUD 付きで約1080p）Google Firebase Cloud Storage にアップロードします：モニターの検知クリップ（検知の約5秒前から10秒後まで、検知が続く場合は最長60秒）、衝撃または手動でロックしたドラレコのクリップ、履歴からバックアップを選んだ動画。サムネイル、カメラ名、モード、検知カテゴリ、録画時刻と長さも一緒にアップロードされ、録音をオンにしている場合はクリップ内の音声もアップロードされます。自動アップロードは「設定 → クラウド動画 → アップロード設定」で個別にオフにでき、Wi-Fi のみに制限することもできます。クラウド動画は30日間、1アカウント最大50 GBまで保存され（超えると古いものから削除）、アプリ内でいつでも削除できます。見られるのはあなたと、共有で「クラウド動画」の権限を与えたメンバーだけです。</p>
+
+<h3>1.7 共有（有料）</h3>
+<p>購読中のアカウントは最大3アカウントをメンバーとして招待できます。所有者にはメンバーのアカウント名とメールアドレスが、メンバーには所有者の名前が表示されます。メンバーが見られるカメラ、ライブ視聴・音声・トーク・イベント画像・イベントの位置・クラウド動画の可否、受け取る通知はすべて所有者が設定し、サーバー側のセキュリティルールで強制されます。メンバーが所有者の端末内の写真や動画を見ることはできません。</p>
+
+<h3>1.8 購入情報</h3>
+<p>支払いは Apple が処理し、当方がカードや支払いの情報を取得することはありません。購読を確認するため、Apple が提供する取引情報（商品、取引 ID、購入・有効期限の日時、テストか本番か）を保存します。</p>
+
+<h3>1.9 広告</h3>
+<p>無料版では Google AdMob の広告を表示します。AdMob は広告の配信、効果測定、表示回数の制限、不正防止のために、端末情報、IP アドレス、広告の操作などを収集することがあります。本アプリはトラッキングの許可（App Tracking Transparency）を求めないため、広告識別子（IDFA）は提供されません。Plus／Pro を購読すると広告は表示されません。詳しくは <a href="https://policies.google.com/technologies/ads">Google の広告ポリシー</a>をご覧ください。</p>
+
+<h3>1.10 アップデートの確認</h3>
+<p>必要なアップデートの確認に Firebase Remote Config を使用しており、Firebase のインストール ID が使われます。</p>
+
+<h3>1.11 天気と地名</h3>
+<p>位置情報を許可している場合、ホーム画面の天気カードは端末のおおよその位置（約1キロメートルの精度）を Apple の天気サービス（WeatherKit）に送って天気を取得し、Apple に現在地の地名を問い合わせます。履歴やイベントで地名を表示するときも、その記録の座標を Apple に送って地名に変換します。これらの問い合わせは Apple が処理し、当方のサーバーを経由せず、当方が取得することはありません。直近の天気の結果は端末内にのみ一時保存されます。位置情報を許可していない場合、天気は表示されません。</p>
+
+<h2>2. 保存場所と外部サービス</h2>
+<table>
+<tr><th>サービス</th><th>用途</th></tr>
+<tr><td>Google Firebase（Authentication、Firestore、Cloud Storage、Cloud Functions、Cloud Messaging、Remote Config）</td><td>アカウント、クラウドイベント、クラウド動画、共有、通知、購読の確認、アップデートの確認。データベースとバックエンドは Google Cloud の台湾リージョン（asia-east1）。</td></tr>
+<tr><td>Apple（Apple でサインイン、App Store、プッシュ通知サービス、WeatherKit、マップの地名検索）</td><td>サインイン、支払いと購読、通知、ホーム画面の天気、地名の表示。</td></tr>
+<tr><td>Google でサインイン</td><td>Google アカウントでのサインイン。</td></tr>
+<tr><td>Cloudflare Realtime TURN</td><td>直接接続できないときの暗号化されたリモート視聴データの中継（保存なし）。</td></tr>
+<tr><td>Google AdMob</td><td>無料版の広告。</td></tr>
+</table>
+<p>これらのサービスは台湾以外の地域でデータを処理することがあり、それぞれのプライバシーポリシーに従います。当方が個人データを販売することはありません。</p>
+
+<h2>3. 保存期間</h2>
+<ul>
+<li>アカウント・プロフィール（名前、プロフィール写真）・端末・共有の情報：アカウントを削除するまで。</li>
+<li>クラウドイベントの画像と位置：Plus は7日、Pro は30日、または削除したとき。購読終了後は新しいイベントの通知は行われず、既存のイベントは期限どおりに削除されます。</li>
+<li>クラウド動画（Pro）：30日、または削除したとき。1アカウント最大50 GBで、超えると古いものから削除されます。ダウングレードや購読終了後は新しい動画はアップロードされず、既存の動画は期限どおりに削除されます。</li>
+<li>リモート接続の情報：1日以内に自動削除。</li>
+<li>購入記録：購読・返金・法的義務の処理に必要な期間。</li>
+</ul>
+
+<h2>4. お客様の権利と選択</h2>
+<ul>
+<li>iPhone の「設定」でいつでもカメラ・写真・位置情報・マイク・通知の権限をオフにできます。</li>
+<li>アプリの「設定 → 通知」で受け取る通知を選んだり、「検知時に通知を送る」をオフにしたりできます。</li>
+<li>アプリの「設定 → 共有」でメンバーの権限変更・削除、共有からの退出ができます。</li>
+<li>アプリの「設定 → アカウントを削除」で、プロフィール、クラウド上のカメラ・イベント・クラウド動画・共有・端末の情報とともにアカウントを削除できます。アカウントを削除しても App Store の購読は解約されません。iPhone の「設定 → Apple ID → サブスクリプション」で解約してください。</li>
+<li>個人データの開示・訂正・削除・利用停止のご請求は <a href="mailto:sentinelgo2025@gmail.com">sentinelgo2025@gmail.com</a> までご連絡ください。</li>
+</ul>
+
+<h2>5. セキュリティ</h2>
+<p>データは暗号化された通信（TLS）で送信されます。クラウド上のデータは Firebase のセキュリティルールで保護され、アカウント本人と所有者が許可したメンバーだけが読み取れます。リモート視聴は WebRTC のエンドツーエンド暗号化（DTLS-SRTP）を使用します。完全に安全なシステムはないため、Apple／Google アカウントは大切に管理してください。</p>
+
+<h2>6. お子様</h2>
+<p>本アプリは13歳未満のお子様を対象としておらず、お子様の個人データを故意に収集することはありません。未成年の方は保護者の同意のもとでご利用ください。</p>
+
+<h2>7. 変更</h2>
+<p>機能や法令の変更に伴い本ポリシーを更新することがあります。更新した場合は本ページに施行日とともに掲載し、重要な変更はアプリ内でお知らせします。</p>
+
+<h2>8. お問い合わせ</h2>
+<p><a href="mailto:sentinelgo2025@gmail.com">sentinelgo2025@gmail.com</a></p>
+
+<footer>&copy; 2025–2026 SentinelGo. All rights reserved.</footer>
+</main>
+</body>
+</html>

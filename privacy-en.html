@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SentinelGo Privacy Policy - SentinelGo</title>
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--text:#1c1c1e;--muted:#5f6368;--accent:#0a64d6;--line:#e3e5e8}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--card:#1c1c1e;--text:#f2f2f7;--muted:#a1a1a6;--accent:#409cff;--line:#2c2c2e}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang TC","Hiragino Sans","Noto Sans TC",sans-serif}
+main{max-width:820px;margin:0 auto;padding:20px 18px 60px}
+header{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;margin-bottom:8px}
+.brand{font-weight:700;font-size:15px;color:var(--muted)}.langs a,.nav a{color:var(--accent);text-decoration:none;font-size:14px;margin-left:10px}
+.nav{margin:4px 0 18px}.nav a{margin:0 12px 0 0}
+h1{font-size:28px;line-height:1.3;margin:10px 0 4px}h2{font-size:20px;margin:30px 0 8px;padding-top:6px;border-top:1px solid var(--line)}h3{font-size:17px;margin:18px 0 4px}
+.meta{color:var(--muted);font-size:14px;margin-bottom:18px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:14px 0}
+ul{padding-left:22px}li{margin:4px 0}table{border-collapse:collapse;width:100%;font-size:14px;margin:10px 0}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--card)}
+a{color:var(--accent)}footer{margin-top:40px;color:var(--muted);font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+<main>
+<header><span class="brand">SentinelGo 行動哨兵</span><span class="langs"><a href="privacy.html">繁體中文</a> <a href="privacy-ja.html">日本語</a></span></header>
+<nav class="nav"><a href="privacy-en.html">Privacy</a><a href="terms-en.html">Terms</a><a href="disclaimer-en.html">Disclaimer</a><a href="support-en.html">Support</a></nav>
+<h1>SentinelGo Privacy Policy</h1>
+<div class="meta">Effective date: November 30, 2026</div>
+
+<p>SentinelGo ("the App", "we") takes your privacy seriously. This policy explains what data we collect, why, where it is stored, how long we keep it, and how you can control it. Our principle is simple: <strong>anything that can be done on your phone stays on your phone. Only when you sign in, subscribe and use cloud features do we send the minimum data needed to the cloud.</strong></p>
+
+<div class="card"><strong>At a glance</strong>
+<ul>
+<li>All detection (people, animals, vehicles, motion) runs on your phone. Camera frames are never sent to a server for analysis.</li>
+<li>Photos, videos and event records stay on your phone (photos in the Photos app, videos and records inside the App). Event clips are compressed and uploaded only if you subscribe to Pro and use Cloud Video Backup.</li>
+<li>Only with a Plus/Pro subscription and cloud features turned on do we upload small event snapshots, kept for 7 days (Plus) or 30 days (Pro) and then deleted automatically. Pro cloud videos are kept for 30 days.</li>
+<li>Live remote video is never recorded or stored on a server.</li>
+<li>You can delete your account in the App at any time, and your cloud data is deleted with it.</li>
+</ul></div>
+
+<h2>1. Data we collect</h2>
+<h3>1.1 Account data</h3>
+<p>You sign in to use the App, with one of:</p>
+<ul>
+<li><strong>Sign in with Apple</strong>: the account identifier Apple provides, plus the name and email you choose to share (possibly an Apple "Hide My Email" relay address).</li>
+<li><strong>Google Sign-In</strong>: your Google account identifier, name and email.</li>
+<li><strong>Guest</strong>: an anonymous identifier only, with no name or email. Guest accounts can't use subscriptions, remote viewing or sharing.</li>
+</ul>
+<p>Purpose: sign-in, recognizing your subscription, and letting your other phones and the family members you allow access your cameras. Accounts are managed by Google Firebase Authentication.</p>
+<p><strong>Profile (name and photo)</strong>: you can set a display name and a profile photo in the App. The photo is shrunk on your phone (about 240×240 pixels) and stored with your name in Google Firebase Firestore. Only you and the accounts in the same sharing group as you (the owner and members) can see them. You can change your name or remove your photo in the App at any time, and they are deleted when you delete your account.</p>
+
+<h3>1.2 Device data</h3>
+<p>When you use remote viewing, notifications or sharing, we store the device name (shown as the camera name), device model, App version, App language, a push token (Firebase Cloud Messaging), and whether the camera is online or recording and when it was last seen.</p>
+
+<h3>1.3 Data that stays on your phone (we never receive it)</h3>
+<ul>
+<li><strong>Camera</strong>: used for detection and recording; frames are processed on the phone by Apple Vision and a built-in recognition model.</li>
+<li><strong>Photos</strong>: Photo mode saves photos to your Photos app; dashcam videos are saved there only when you tap "Save to Photos".</li>
+<li><strong>Videos and event records</strong>: stored inside the App; loop recording overwrites the oldest videos based on the capacity you choose (except Pro Cloud Video Backup, see 1.6).</li>
+<li><strong>Location</strong>: used for event locations and dashcam speed, heading and route; stored on the phone (for cloud event locations see 1.5; for weather and place names see 1.11).</li>
+<li><strong>Microphone</strong>: audio is recorded only when you turn on audio in Dashcam or Monitor, and is kept only inside the video file (with Pro Cloud Video Backup, the audio in uploaded clips is uploaded too). Push-to-talk audio is streamed live and never stored.</li>
+<li><strong>Motion sensors</strong>: used for dashcam G-force and impact detection.</li>
+</ul>
+<p>Deleting the App deletes this data (except photos and videos you saved to the Photos app).</p>
+
+<h3>1.4 Remote viewing (paid)</h3>
+<p>Live video and audio travel encrypted between the two phones over WebRTC. When a direct connection isn't possible, encrypted data is relayed through Cloudflare's servers, which can't decrypt, record or store it. To set up a connection, connection details (including network addresses) are stored briefly in Firestore and deleted automatically within 1 day. Only one person can watch live at a time, and the camera phone shows who is watching.</p>
+
+<h3>1.5 Cloud events and notifications (paid)</h3>
+<p>With a Plus/Pro subscription and "Send alerts on detection" turned on, the camera phone uploads a reduced snapshot (about 640 pixels on the long side), the detection category, camera name and time; if the phone has location permission, the event location is stored too. Notification content (camera name and category) is delivered via Google Firebase Cloud Messaging and Apple Push Notification service. Cloud events are deleted automatically after 7 days (Plus) or 30 days (Pro), and you can delete them in the App at any time.</p>
+
+<h3>1.6 Cloud Video Backup (Pro)</h3>
+<p>With a Pro subscription, the following videos are compressed (monitor about 720p; dashcam with HUD about 1080p) and uploaded to Google Firebase Cloud Storage: monitor detection clips (about 5 seconds before to 10 seconds after a detection, up to 60 seconds while detections continue), dashcam clips locked by an impact or manually, and clips you choose to back up from History. A thumbnail, camera name, mode, detection category, recording time and length are uploaded with them; if you turned on audio, the audio in the clip is uploaded too. Each automatic upload can be turned off in Settings → Cloud Videos → Upload Settings, and you can limit uploads to Wi-Fi. Cloud videos are kept for 30 days, up to 50 GB per account (the oldest are removed first), and you can delete them in the App at any time. Only you and the sharing members you give the "Cloud videos" permission can see them.</p>
+
+<h3>1.7 Sharing (paid)</h3>
+<p>A subscribed account can invite up to 3 accounts as members. The owner sees members' account names and emails; members see the owner's name. Which cameras members can see, and whether they can watch live, listen, talk, view snapshots, event locations and cloud videos, and which alerts they receive, are all set by the owner and enforced by server-side security rules. Members never see photos or videos stored on the owner's phone.</p>
+
+<h3>1.8 Purchase data</h3>
+<p>Payments are handled by Apple; we never receive your card or payment details. To confirm your subscription we store the transaction data Apple provides: product, transaction ID, purchase and expiry time, and sandbox or production environment.</p>
+
+<h3>1.9 Advertising</h3>
+<p>The free version shows Google AdMob ads. AdMob may collect device information, IP address and ad interactions to deliver ads, measure performance, limit frequency and prevent fraud. The App does not request tracking permission (App Tracking Transparency), so your advertising identifier (IDFA) is not shared. Plus/Pro subscribers see no ads. See <a href="https://policies.google.com/technologies/ads">Google's advertising policies</a>.</p>
+
+<h3>1.10 Update check</h3>
+<p>We use Firebase Remote Config to check for required updates, which uses a Firebase installation ID.</p>
+
+<h3>1.11 Weather and place names</h3>
+<p>If you allow location access, the weather card on the home screen sends your approximate location (accurate to about 1 km) to Apple Weather (WeatherKit) to get the weather, and to Apple to look up the name of the place. When history and events show a place name, the coordinates of that record are also sent to Apple to turn them into a place name. These requests are handled by Apple, do not pass through our servers, and we never receive them. Only the latest weather result is cached on your phone. Without location access, no weather is shown.</p>
+
+<h2>2. Storage and third-party services</h2>
+<table>
+<tr><th>Service</th><th>Purpose</th></tr>
+<tr><td>Google Firebase (Authentication, Firestore, Cloud Storage, Cloud Functions, Cloud Messaging, Remote Config)</td><td>Accounts, cloud events, cloud videos, sharing, notifications, subscription checks, update checks. Database and backend in the Google Cloud Taiwan region (asia-east1).</td></tr>
+<tr><td>Apple (Sign in with Apple, App Store, Push Notification service, WeatherKit, Maps place-name lookup)</td><td>Sign-in, payments and subscriptions, notifications, home-screen weather, place names.</td></tr>
+<tr><td>Google Sign-In</td><td>Signing in with Google.</td></tr>
+<tr><td>Cloudflare Realtime TURN</td><td>Relaying encrypted remote-viewing data when a direct connection fails (not stored).</td></tr>
+<tr><td>Google AdMob</td><td>Ads in the free version.</td></tr>
+</table>
+<p>These services may process data outside Taiwan under their own privacy policies. We do not sell your personal data.</p>
+
+<h2>3. Retention</h2>
+<ul>
+<li>Account, profile (name and photo), device and sharing data: until you delete your account.</li>
+<li>Cloud event snapshots and locations: 7 days (Plus), 30 days (Pro), or until you delete them. After a subscription ends, new events are no longer pushed and existing ones are deleted on schedule.</li>
+<li>Cloud videos (Pro): 30 days, or until you delete them; up to 50 GB per account, with the oldest removed first above that. After a downgrade or when the subscription ends, no new videos are uploaded and existing ones are deleted on schedule.</li>
+<li>Remote connection details: deleted automatically within 1 day.</li>
+<li>Purchase records: as long as needed for subscriptions, refunds and legal obligations.</li>
+</ul>
+
+<h2>4. Your rights and choices</h2>
+<ul>
+<li>Turn camera, photos, location, microphone and notification permissions off any time in iPhone Settings.</li>
+<li>In the App, Settings → Notifications lets you choose which alerts to receive or turn off "Send alerts on detection".</li>
+<li>In the App, Settings → Sharing lets you change member permissions, remove members or leave a share.</li>
+<li>In the App, Settings → Delete Account deletes your account along with its profile, cloud cameras, events, cloud videos, sharing and device data. Deleting your account does not cancel an App Store subscription; cancel in iPhone Settings → Apple ID → Subscriptions.</li>
+<li>You may request access to, correction of, or deletion of your personal data, or ask us to stop processing it, by emailing <a href="mailto:sentinelgo2025@gmail.com">sentinelgo2025@gmail.com</a>.</li>
+</ul>
+
+<h2>5. Security</h2>
+<p>Data is sent over encrypted connections (TLS). Cloud data is protected by Firebase security rules so that only the account owner and members authorized by the owner can read it. Remote viewing uses WebRTC end-to-end encryption (DTLS-SRTP). No system is 100% secure, so please keep your Apple/Google account safe.</p>
+
+<h2>6. Children</h2>
+<p>The App is not directed to children under 13, and we do not knowingly collect their personal data. Minors should use the App with a parent or guardian's consent.</p>
+
+<h2>7. Changes</h2>
+<p>We may update this policy when features or laws change. Updates are posted on this page with a new effective date, and significant changes are announced in the App.</p>
+
+<h2>8. Contact</h2>
+<p>Questions about this policy: <a href="mailto:sentinelgo2025@gmail.com">sentinelgo2025@gmail.com</a></p>
+
+<footer>&copy; 2025–2026 SentinelGo. All rights reserved.</footer>
+</main>
+</body>
+</html>
