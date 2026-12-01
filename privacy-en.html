@@ -23,14 +23,14 @@ a{color:var(--accent)}footer{margin-top:40px;color:var(--muted);font-size:13px;t
 <header><span class="brand">SentinelGo 行動哨兵</span><span class="langs"><a href="privacy.html">繁體中文</a> <a href="privacy-ja.html">日本語</a></span></header>
 <nav class="nav"><a href="privacy-en.html">Privacy</a><a href="terms-en.html">Terms</a><a href="disclaimer-en.html">Disclaimer</a><a href="support-en.html">Support</a></nav>
 <h1>SentinelGo Privacy Policy</h1>
-<div class="meta">Effective date: November 30, 2026</div>
+<div class="meta">Effective date: December 2, 2026</div>
 
 <p>SentinelGo ("the App", "we") takes your privacy seriously. This policy explains what data we collect, why, where it is stored, how long we keep it, and how you can control it. Our principle is simple: <strong>anything that can be done on your phone stays on your phone. Only when you sign in, subscribe and use cloud features do we send the minimum data needed to the cloud.</strong></p>
 
 <div class="card"><strong>At a glance</strong>
 <ul>
 <li>All detection (people, animals, vehicles, motion) runs on your phone. Camera frames are never sent to a server for analysis.</li>
-<li>Photos, videos and event records stay on your phone (photos in the Photos app, videos and records inside the App). Event clips are compressed and uploaded only if you subscribe to Pro and use Cloud Video Backup.</li>
+<li>Photos, videos and event records stay on your phone (photos in the Photos app, videos and records inside the App). Event clips and sharper photo-alert photos are compressed and uploaded only if you subscribe to Pro and use Cloud Video Backup.</li>
 <li>Only with a Plus/Pro subscription and cloud features turned on do we upload small event snapshots, kept for 7 days (Plus) or 30 days (Pro) and then deleted automatically. Pro cloud videos are kept for 30 days.</li>
 <li>Live remote video is never recorded or stored on a server.</li>
 <li>You can delete your account in the App at any time, and your cloud data is deleted with it.</li>
@@ -62,16 +62,16 @@ a{color:var(--accent)}footer{margin-top:40px;color:var(--muted);font-size:13px;t
 <p>Deleting the App deletes this data (except photos and videos you saved to the Photos app).</p>
 
 <h3>1.4 Remote viewing (paid)</h3>
-<p>Live video and audio travel encrypted between the two phones over WebRTC. When a direct connection isn't possible, encrypted data is relayed through Cloudflare's servers, which can't decrypt, record or store it. To set up a connection, connection details (including network addresses) are stored briefly in Firestore and deleted automatically within 1 day. Only one person can watch live at a time, and the camera phone shows who is watching.</p>
+<p>Live video and audio travel encrypted between the two phones over WebRTC. When a direct connection isn't possible, encrypted data is relayed through Cloudflare's servers, which can't decrypt, record or store it. To set up a connection, connection details (including network addresses) are stored briefly in Firestore and deleted automatically within 1 day. How many devices can watch live at the same time depends on the camera account's plan (up to 3 with Plus, up to 5 with Pro), and the camera phone shows who is watching. Connection details are signed with your account key (see 1.12), so a connection can't be set up if a server alters them.</p>
 
 <h3>1.5 Cloud events and notifications (paid)</h3>
-<p>With a Plus/Pro subscription and "Send alerts on detection" turned on, the camera phone uploads a reduced snapshot (about 640 pixels on the long side), the detection category, camera name and time; if the phone has location permission, the event location is stored too. Notification content (camera name and category) is delivered via Google Firebase Cloud Messaging and Apple Push Notification service. Cloud events are deleted automatically after 7 days (Plus) or 30 days (Pro), and you can delete them in the App at any time.</p>
+<p>With a Plus/Pro subscription and "Send alerts on detection" turned on, the camera phone uploads a reduced snapshot (about 640 pixels on the long side), the detection category, camera name and time; if the phone has location permission, the event location is stored too. Snapshots and event locations are end-to-end encrypted on the camera phone before upload (see 1.12), and we cannot view them; the detection category, camera name and time are not encrypted because they are used for notifications. Notification content (camera name and category) is delivered via Google Firebase Cloud Messaging and Apple Push Notification service. With Pro, photo alerts also upload a sharper photo of the same frame (about 1920 pixels on the long side); it is likewise end-to-end encrypted on the camera phone before upload, is kept and deleted together with its event, and counts toward the 50 GB cloud video storage. Cloud events are deleted automatically after 7 days (Plus) or 30 days (Pro), and you can delete them in the App at any time.</p>
 
 <h3>1.6 Cloud Video Backup (Pro)</h3>
-<p>With a Pro subscription, the following videos are compressed (monitor about 720p; dashcam with HUD about 1080p) and uploaded to Google Firebase Cloud Storage: monitor detection clips (about 5 seconds before to 10 seconds after a detection, up to 60 seconds while detections continue), dashcam clips locked by an impact or manually, and clips you choose to back up from History. A thumbnail, camera name, mode, detection category, recording time and length are uploaded with them; if you turned on audio, the audio in the clip is uploaded too. Each automatic upload can be turned off in Settings → Cloud Videos → Upload Settings, and you can limit uploads to Wi-Fi. Cloud videos are kept for 30 days, up to 50 GB per account (the oldest are removed first), and you can delete them in the App at any time. Only you and the sharing members you give the "Cloud videos" permission can see them.</p>
+<p>With a Pro subscription, the following videos are compressed (monitor about 720p; dashcam with HUD about 1080p) and uploaded to Google Firebase Cloud Storage: monitor detection clips (about 5 seconds before to 10 seconds after a detection, up to 60 seconds while detections continue), dashcam clips locked by an impact or manually, and clips you choose to back up from History. A thumbnail, camera name, mode, detection category, recording time and length are uploaded with them; if you turned on audio, the audio in the clip is uploaded too. Videos (including audio) and thumbnails are end-to-end encrypted on the phone before upload (see 1.12), and we cannot view them; camera name, mode, detection category, recording time, length and file size are not encrypted because they are used for management and storage limits. Each automatic upload can be turned off in Settings → Cloud Videos → Upload Settings, and you can limit uploads to Wi-Fi. Cloud videos are kept for 30 days, up to 50 GB per account (the oldest are removed first), and you can delete them in the App at any time. Only you and the sharing members you give the "Cloud videos" permission can open them.</p>
 
 <h3>1.7 Sharing (paid)</h3>
-<p>A subscribed account can invite up to 3 accounts as members. The owner sees members' account names and emails; members see the owner's name. Which cameras members can see, and whether they can watch live, listen, talk, view snapshots, event locations and cloud videos, and which alerts they receive, are all set by the owner and enforced by server-side security rules. Members never see photos or videos stored on the owner's phone.</p>
+<p>A subscribed account can invite other accounts as members (up to 3 with Plus, up to 5 with Pro). The owner sees members' account names and emails; members see the owner's name. Which cameras members can see, and whether they can watch live, listen, talk, view snapshots, event locations and cloud videos, and which alerts they receive, are all set by the owner and enforced by server-side security rules. Members never see photos or videos stored on the owner's phone. Members can save the event snapshots, photos and cloud videos they are allowed to see to their own phones.</p>
 
 <h3>1.8 Purchase data</h3>
 <p>Payments are handled by Apple; we never receive your card or payment details. To confirm your subscription we store the transaction data Apple provides: product, transaction ID, purchase and expiry time, and sandbox or production environment.</p>
@@ -84,6 +84,9 @@ a{color:var(--accent)}footer{margin-top:40px;color:var(--muted);font-size:13px;t
 
 <h3>1.11 Weather and place names</h3>
 <p>If you allow location access, the weather card on the home screen sends your approximate location (accurate to about 1 km) to Apple Weather (WeatherKit) to get the weather, and to Apple to look up the name of the place. When history and events show a place name, the coordinates of that record are also sent to Apple to turn them into a place name. These requests are handled by Apple, do not pass through our servers, and we never receive them. Only the latest weather result is cached on your phone. Without location access, no weather is shown.</p>
+
+<h3>1.12 End-to-end encryption</h3>
+<p>Cloud event snapshots, photo-alert photos (Pro), event locations, cloud videos and their thumbnails are encrypted on your phone with AES-256-GCM before they are uploaded. The account key needed to open them exists only on your devices (in the system keychain; if you use iCloud Keychain it syncs between your Apple devices). Our server stores only a key fingerprint and a copy of the key encrypted with a recovery key that you keep yourself; on a new phone you can get the key from a one-time QR code shown on another phone, or with your recovery key. When you invite family members, your key is delivered encrypted with a secret in the invite code that only travels between your phones. As a result, neither we (the developer) nor the cloud provider can view this content. If you lose all your devices and do not have your recovery key, your cloud snapshots, photos and videos cannot be recovered, and we cannot help recover them. Account name, profile photo, camera names, detection categories, times, video length and size are not encrypted; they are used for notifications and storage limits.</p>
 
 <h2>2. Storage and third-party services</h2>
 <table>
@@ -98,9 +101,10 @@ a{color:var(--accent)}footer{margin-top:40px;color:var(--muted);font-size:13px;t
 
 <h2>3. Retention</h2>
 <ul>
-<li>Account, profile (name and photo), device and sharing data: until you delete your account.</li>
+<li>Account, profile (name and photo), device and sharing data, and encryption key data (key fingerprint and the key copy encrypted with your recovery key): until you delete your account.</li>
 <li>Cloud event snapshots and locations: 7 days (Plus), 30 days (Pro), or until you delete them. After a subscription ends, new events are no longer pushed and existing ones are deleted on schedule.</li>
 <li>Cloud videos (Pro): 30 days, or until you delete them; up to 50 GB per account, with the oldest removed first above that. After a downgrade or when the subscription ends, no new videos are uploaded and existing ones are deleted on schedule.</li>
+<li>Photo-alert photos (Pro): kept with their event for 30 days, or until you delete the event; they count toward the 50 GB cloud video storage.</li>
 <li>Remote connection details: deleted automatically within 1 day.</li>
 <li>Purchase records: as long as needed for subscriptions, refunds and legal obligations.</li>
 </ul>
@@ -110,12 +114,12 @@ a{color:var(--accent)}footer{margin-top:40px;color:var(--muted);font-size:13px;t
 <li>Turn camera, photos, location, microphone and notification permissions off any time in iPhone Settings.</li>
 <li>In the App, Settings → Notifications lets you choose which alerts to receive or turn off "Send alerts on detection".</li>
 <li>In the App, Settings → Sharing lets you change member permissions, remove members or leave a share.</li>
-<li>In the App, Settings → Delete Account deletes your account along with its profile, cloud cameras, events, cloud videos, sharing and device data. Deleting your account does not cancel an App Store subscription; cancel in iPhone Settings → Apple ID → Subscriptions.</li>
+<li>In the App, Settings → Delete Account deletes your account along with its profile, cloud cameras, events, cloud videos and photos, sharing and device data. Deleting your account does not cancel an App Store subscription; cancel in iPhone Settings → Apple ID → Subscriptions.</li>
 <li>You may request access to, correction of, or deletion of your personal data, or ask us to stop processing it, by emailing <a href="mailto:sentinelgo2025@gmail.com">sentinelgo2025@gmail.com</a>.</li>
 </ul>
 
 <h2>5. Security</h2>
-<p>Data is sent over encrypted connections (TLS). Cloud data is protected by Firebase security rules so that only the account owner and members authorized by the owner can read it. Remote viewing uses WebRTC end-to-end encryption (DTLS-SRTP). No system is 100% secure, so please keep your Apple/Google account safe.</p>
+<p>Data is sent over encrypted connections (TLS). Cloud event snapshots and photos, event locations and cloud videos are additionally end-to-end encrypted (see 1.12): only encrypted content is stored in the cloud, and we cannot view it. Cloud data is also protected by Firebase security rules so that only the account owner and members authorized by the owner can access it. Remote viewing uses WebRTC end-to-end encryption (DTLS-SRTP), and connection details are verified with a signature from your account key. No system is 100% secure, so please keep your Apple/Google account and recovery key safe.</p>
 
 <h2>6. Children</h2>
 <p>The App is not directed to children under 13, and we do not knowingly collect their personal data. Minors should use the App with a parent or guardian's consent.</p>
